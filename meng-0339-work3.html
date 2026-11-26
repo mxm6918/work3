@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>趵突泉街 · 城市旅行写生本交流夜</title>
+<style>
+    /* 给卡片内部各区域留出左右呼吸空间（不改动 .page 本身） */
+    .page > div {
+        padding-left: 26px;
+        padding-right: 26px;
+    }
+
+    /* 页面整体：海盐青氛围的渐变背景 + 居中布局 */
+    body {
+        font-family: "Microsoft YaHei", "PingFang SC", Arial, sans-serif;
+        background: linear-gradient(135deg, #eef8f8, #dceef0);
+        color: #274b52;
+        text-align: center;
+    }
+
+    /* 主内容卡片：除背景色外，与作业给定的 .page 完全一致 */
+    .page {
+        display: inline-block;
+        background-color: #E3F7F7;
+        box-shadow: 0 0 30px rgba(80, 58, 35, 0.25);
+        text-align: left;
+        max-width: 720px;
+    }
+
+    /* 并集选择器：统一六级标题的颜色与字间距 */
+    h1, h2, h3, h4, h5, h6 {
+        color: #18545e;
+        letter-spacing: 1px;
+    }
+
+    h1 {
+        font-size: 190%;
+        text-align: center;
+        line-height: 1.35;
+    }
+
+    /* 类选择器：居中、右对齐 */
+    .center {
+        text-align: center;
+    }
+
+    .right {
+        text-align: right;
+    }
+
+    /* ID 选择器：只作用于 <p id="intro">，让它放大、加粗、变暖色 */
+    p#intro {
+        font-size: 135%;
+        font-weight: bold;
+        color: #c0562e;
+        line-height: 1.8;
+    }
+
+    /* 活动介绍的普通段落：行高与字距让阅读更舒服 */
+    .intro-text {
+        line-height: 1.8;
+        letter-spacing: 0.5px;
+    }
+
+    /* 区域小标题 */
+    .section-title {
+        text-align: center;
+    }
+
+    /* 表格基础样式：用背景色和行高区分层次 */
+    table {
+        width: 100%;
+        background-color: #f4fcfc;
+        font-size: 90%;
+    }
+
+    th {
+        background-color: #bfe6e8;
+        font-weight: bold;
+        text-align: left;
+        line-height: 2.2;
+    }
+
+    td {
+        line-height: 2.0;
+    }
+
+    /* 斑马纹：隔行浅一档，方便阅读表格 */
+    table tr:nth-child(even) {
+        background-color: #eaf7f8;
+    }
+
+    /* 鼠标移入整行高亮 */
+    table tr:hover {
+        background-color: #d5eef0;
+    }
+
+    /* 后代选择器：仅当 div 里的 table 里有链接时，才放大加粗这份名单 */
+    div table a {
+        font-weight: bold;
+        font-size: 115%;
+        color: #0f5f6b;
+    }
+
+    /* 链接伪类：四种状态分别给出颜色 */
+    a:link {
+        color: #2b7a85;
+        text-decoration: none;
+    }
+
+    a:visited {
+        color: #6d8b8f;
+        text-decoration: none;
+    }
+
+    a:hover {
+        color: #e07a3f;
+        text-decoration: underline;
+    }
+
+    a:active {
+        color: #3b4f96;
+        text-decoration: underline;
+    }
+
+    /* 带类名的链接：两条主链接各有主色 */
+    a.red:link {
+        color: #d1592f;
+    }
+
+    a.red:visited {
+        color: #a0603f;
+    }
+
+    a.red:active {
+        color: #3b4f96;
+    }
+
+    a.blue:link {
+        color: #1f6f9c;
+    }
+
+    a.blue:visited {
+        color: #527f96;
+    }
+
+    a.blue:active {
+        color: #3b4f96;
+    }
+
+    /* 伪元素：段落首字放大，做出杂志式排版感 */
+    p::first-letter {
+        font-size: 125%;
+        font-weight: bold;
+        color: #c0562e;
+    }
+
+    /* 伪元素：每个 div 的第一行加重，让区域开头更醒目 */
+    div::first-line {
+        color: #0f5f6b;
+        font-weight: bold;
+    }
+
+    /* 底部公告：字号略小，层次更清晰 */
+    .notice {
+        font-size: 90%;
+        line-height: 1.75;
+    }
+
+    /* 细分隔线：用渐变模拟，不使用 border */
+    .divider {
+        height: 1px;
+        background: linear-gradient(to right, rgba(15, 95, 107, 0), rgba(15, 95, 107, 0.5), rgba(15, 95, 107, 0));
+    }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+    <!-- ① 顶部标题区：div 内含 h1 主标题 -->
+    <div class="header">
+        <h1>趵突泉街 · 城市旅行写生本交流夜<br>City Sketchbook Night</h1>
+        <p class="center">—— 城市旅行写生本交流社 2026 年冬季招新 ——</p>
+    </div>
+
+    <div class="divider"></div><br>
+
+    <!-- ② 活动介绍区：h2 + 两段介绍 + 一段重要提示 -->
+    <div>
+        <h2 id="intro" class="center">本周六夜：把一段 journey 画进速写本</h2>
+
+        <p class="intro-text">
+            我们是把速写本永远塞在背包侧袋里的一群人。这个冬天，社团沿着趵突泉街到大明湖的路线，
+            邀请你参加一场属于城市的 Sketchbook Night：带上 travel 的心情，和陌生人并肩坐在街角，
+            画下泉水、路灯与行人的影子。
+        </p>
+
+        <p class="intro-text">
+            活动当晚 18:30 在趵突泉街东口集合，先由老社员分享自己旅行途中的记录方法，
+            再分组沿着曲水亭街慢走四十分钟，中途在泉边停留写生；
+            20:30 回到「纸间」文具店围坐，交换本子、聊一聊每一页背后的故事。
+            不需要画得多好，只需要愿意记录。
+        </p>
+
+        <p class="intro-text right">
+            社费全免，材料自备；我们只借给你一段值得被画下来的城市夜色。
+        </p>
+
+        <!-- 重要提示：这个 p 使用 id="intro"，会被 p#intro 放大加粗 -->
+        <p id="intro">
+            重要提示：本期活动限 12 人，请自带速写本与一支笔；报名截止 11 月 27 日中午 12:00，
+            提交报名后请留意群消息里的确认通知。
+        </p>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ③ 活动报名信息表格区：h3 + 表格（含表头与 4 行数据） -->
+    <div>
+        <h3 class="section-title">本期报名名单 · 写生本交换</h3>
+
+        <table>
+            <tr>
+                <th>编号</th>
+                <th>昵称</th>
+                <th>常走的写生路线</th>
+                <th>本子已画页数</th>
+                <th>报名状态</th>
+            </tr>
+            <tr>
+                <td>01</td>
+                <td><a href="https://example.com/sketcher1">阿榆</a></td>
+                <td>趵突泉街 — 曲水亭街</td>
+                <td>23 页</td>
+                <td>已确认席位</td>
+            </tr>
+            <tr>
+                <td>02</td>
+                <td><a href="https://example.com/sketcher2">小满</a></td>
+                <td>大明湖 — 超然楼</td>
+                <td>17 页</td>
+                <td>已确认席位</td>
+            </tr>
+            <tr>
+                <td>03</td>
+                <td>木木</td>
+                <td>老商埠 — 经四路</td>
+                <td>31 页</td>
+                <td>待确认</td>
+            </tr>
+            <tr>
+                <td>04</td>
+                <td>Nana</td>
+                <td>千佛山 — 佛慧山</td>
+                <td>9 页</td>
+                <td>候补名单</td>
+            </tr>
+        </table>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ④ 页面链接区：div 内含两条链接，分别带 red / blue 类 -->
+    <div class="center">
+        <div>
+            <p>
+                <a class="red" href="https://mxm6918.github.io/work_2/meng-0339-work2.html">翻看往期活动照片</a><br>
+                <a class="blue" href="https://mxm6918.github.io/work_2/meng-0339-work2.html">记录咨询 · 在线咨询活动详情</a>
+            </p>
+        </div>
+    </div>
+
+    <br><div class="divider"></div><br>
+
+    <!-- ⑤ 底部公告区：div.notice 内至少三段公告，用 br 换行 -->
+    <div class="notice">
+        集合方式：每周五 18:30 在趵突泉街东口的老槐树下集合，请提前十分钟到达，别忘记你的速写本。<br>
+        天气提醒：冬夜风凉，记得多带一件外套；如遇下雨，活动改为室内围坐分享，时间不变。<br>
+        作品约定：分享时请为每一页速写写下一句旅途记录，年末我们会把这些页子装订成社团合订本。<br>
+        线下咨询：「纸间」文具店，趵突泉街 12 号，工作日下午都有人值班。
+    </div>
+
+    <br>
+
+</div>
+
+</body>
+</html>
